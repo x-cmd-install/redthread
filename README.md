@@ -44,12 +44,12 @@ Total: **8,781** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 1 | 1 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-01 | 1 | 1 | 0 | 0 | 0 | 10 |
-| last180d | 2026-06-03 | 1 | 6 | 0 | 1 | 0 | 20 |
-| 360d | 2025-12-05 | 1 | 6 | 0 | 1 | 0 | 42 |
-| last720d | 2024-12-10 | 1 | 6 | 0 | 1 | 0 | 48 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 1 | 1 | 0 | 0 | 0 | 10 |
+| 90d | 2026-09-02 | 1 | 1 | 0 | 0 | 0 | 10 |
+| last180d | 2026-06-04 | 1 | 6 | 0 | 1 | 0 | 20 |
+| 360d | 2025-12-06 | 1 | 6 | 0 | 1 | 0 | 42 |
+| last720d | 2024-12-11 | 1 | 6 | 0 | 1 | 0 | 48 |
 
 ## Improve this data
 
@@ -60,4 +60,4 @@ Install metadata for redthread lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:05:44Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:24:18Z._
