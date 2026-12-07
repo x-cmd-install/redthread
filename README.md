@@ -34,7 +34,7 @@ Total: **8,781** lines of code across **35** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 71 · **Forks**: 7 · **Open issues**: 1 · **Contributors**: 3
+- **Stars**: 72 · **Forks**: 7 · **Open issues**: 1 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -44,12 +44,12 @@ Total: **8,781** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 1 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 1 | 1 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 1 | 6 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 1 | 6 | 0 | 1 | 0 | 0 |
-| last720d | 2024-12-16 | 1 | 6 | 0 | 1 | 0 | 48 |
+| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-08 | 1 | 1 | 0 | 0 | 0 | 10 |
+| 90d | 2026-09-08 | 1 | 1 | 0 | 0 | 0 | 10 |
+| last180d | 2026-06-10 | 1 | 6 | 0 | 0 | 0 | 20 |
+| 360d | 2025-12-12 | 1 | 6 | 0 | 1 | 0 | 42 |
+| last720d | 2024-12-17 | 1 | 6 | 0 | 1 | 0 | 48 |
 
 ## Improve this data
 
@@ -60,4 +60,4 @@ Install metadata for redthread lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:41:15Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:35:37Z._
